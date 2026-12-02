@@ -1,1 +1,2 @@
-НИРС 2026
+# Cooperative-path-following-USV-ROV
+Моделирование совместного движения БЭК и ТНПА
